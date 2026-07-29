@@ -1,4 +1,4 @@
-# Company-s-payroll-studies.
+# Company's payroll Studies.
 A Company's Employee studies that shows the strengths and performance of departments in various Business Units.
 <img width="1112" height="555" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/903e7cc2-2107-4697-8b1a-939fc4a3b591" />
 Which department has the highest average annual salary?
